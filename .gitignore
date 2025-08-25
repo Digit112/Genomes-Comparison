@@ -1,0 +1,8 @@
+# FASTA files containing the genomes to be compared.
+# Downloadable from:
+# https://hgdownload.soe.ucsc.edu/goldenPath/hs1/bigZips/
+# https://hgdownload.soe.ucsc.edu/goldenPath/panTro6/bigZips/
+*.fa
+*.fa.gz
+
+*.exe
